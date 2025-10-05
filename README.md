@@ -51,7 +51,7 @@
 ### 🌐 Connect with Me  
 
 <p align="center">
-  <a href="https://linkedin.com/in/hasibulhasanshanto" target="_blank">
+  <a href="https://www.linkedin.com/in/md-hasibul-hasan-shanto-b29664350/" target="_blank">
     <img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
   <a href="https://github.com/ShantoITE01" target="_blank">
@@ -85,3 +85,4 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=ShantoITE01&label=Profile%20Views&color=00bfff&style=flat" alt="Profile views" />
 </p>
+
